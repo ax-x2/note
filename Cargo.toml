@@ -1,0 +1,11 @@
+[package]
+name = "note"
+description = "note cli"
+license = "MIT"
+version = "0.1.0"
+edition = "2024"
+
+repository = "https://github.com/ax-x2/note"
+homepage = "https://1000x.sh"
+
+[dependencies]
